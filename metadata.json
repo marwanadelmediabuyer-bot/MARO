@@ -1,0 +1,8 @@
+{
+  "name": "لوحة تحكم إعلانية",
+  "description": "لوحة التحكم التسويقية والإعلانية المتكاملة لشركة TEEC ومتابعة الحملات الإعلانية ومجموعات العمل ومزامنة منصات Meta و Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
